@@ -90,9 +90,9 @@ In **Actions** → **Daily Evolution** → **Enable workflow**
 
 <!-- DOG_STATS_START -->
 - **Generation**: 2
-- **Age**: 386 days
-- **Mutations**: 171
-- **Rarity Score**: 63.3/100
+- **Age**: 387 days
+- **Mutations**: 172
+- **Rarity Score**: 55.0/100
 <!-- DOG_STATS_END -->
 
 ## Family Tree
