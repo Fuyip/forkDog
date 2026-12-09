@@ -6255,6 +6255,22 @@
         "special": "transcendent"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-09T10:54:20.079740",
+      "dna_hash": "e9b4d02f6825b0d3",
+      "generation": 2,
+      "mutation_count": 175,
+      "rarity_score": 63.33333333333333,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "mischievous",
+        "accessory": "diamond_chain",
+        "pattern": "fractals",
+        "background": "sunset",
+        "special": "mythical"
+      },
+      "story": "Your dog evolved! Changes: accessory: horns \u2192 diamond_chain, special: transcendent \u2192 mythical"
     }
   ]
 }
