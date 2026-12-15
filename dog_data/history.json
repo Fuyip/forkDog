@@ -6351,6 +6351,22 @@
         "special": "mythical"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-15T19:17:04.713316",
+      "dna_hash": "04543ac9c1b68bf0",
+      "generation": 2,
+      "mutation_count": 181,
+      "rarity_score": 65.0,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "mischievous",
+        "accessory": "golden_crown",
+        "pattern": "fractals",
+        "background": "forest",
+        "special": "mythical"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
