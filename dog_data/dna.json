@@ -1,8 +1,8 @@
 {
   "generation": 2,
   "parent_id": "387085621eef98ac",
-  "dna_hash": "04543ac9c1b68bf0",
-  "mutation_count": 181,
+  "dna_hash": "58eede7c4c5ef877",
+  "mutation_count": 182,
   "birth_timestamp": 581583,
   "traits": {
     "body_color": {
@@ -11,9 +11,9 @@
       "gene_sequence": "5713892a"
     },
     "face_expression": {
-      "value": "mischievous",
+      "value": "cool",
       "rarity": "uncommon",
-      "gene_sequence": "d6a9b234"
+      "gene_sequence": "abb5bfe3"
     },
     "accessory": {
       "value": "golden_crown",
