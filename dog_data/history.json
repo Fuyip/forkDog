@@ -6431,6 +6431,22 @@
         "special": "mythical"
       },
       "story": "Your dog evolved! Changes: accessory: wings \u2192 golden_crown"
+    },
+    {
+      "timestamp": "2026-12-20T04:38:06.211765",
+      "dna_hash": "58eede7c4c5ef877",
+      "generation": 2,
+      "mutation_count": 184,
+      "rarity_score": 65.0,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "cool",
+        "accessory": "golden_crown",
+        "pattern": "fractals",
+        "background": "forest",
+        "special": "mythical"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
