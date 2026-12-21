@@ -6447,6 +6447,22 @@
         "special": "mythical"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-21T05:04:23.824532",
+      "dna_hash": "240eccd637b89d8d",
+      "generation": 2,
+      "mutation_count": 185,
+      "rarity_score": 65.0,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "cool",
+        "accessory": "golden_crown",
+        "pattern": "fractals",
+        "background": "forest",
+        "special": "godlike"
+      },
+      "story": "Your dog evolved! Changes: special: mythical \u2192 godlike"
     }
   ]
 }
