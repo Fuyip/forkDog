@@ -6479,6 +6479,22 @@
         "special": "godlike"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-23T05:42:25.468202",
+      "dna_hash": "a644ccf67f34eaaa",
+      "generation": 2,
+      "mutation_count": 186,
+      "rarity_score": 65.0,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "cool",
+        "accessory": "wings",
+        "pattern": "fractals",
+        "background": "forest",
+        "special": "godlike"
+      },
+      "story": "Your dog evolved! Changes: accessory: golden_crown \u2192 wings"
     }
   ]
 }
