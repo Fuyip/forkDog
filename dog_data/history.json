@@ -6495,6 +6495,22 @@
         "special": "godlike"
       },
       "story": "Your dog evolved! Changes: accessory: golden_crown \u2192 wings"
+    },
+    {
+      "timestamp": "2026-12-24T05:45:26.201492",
+      "dna_hash": "eda65775b59b9fda",
+      "generation": 2,
+      "mutation_count": 187,
+      "rarity_score": 65.0,
+      "traits": {
+        "body_color": "holographic",
+        "face_expression": "cool",
+        "accessory": "wings",
+        "pattern": "fractals",
+        "background": "forest",
+        "special": "godlike"
+      },
+      "story": "Your dog evolved! Changes: body_color: crystal \u2192 holographic"
     }
   ]
 }
